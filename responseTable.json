@@ -1,0 +1,277 @@
+[
+    {
+        "regex": "I am (.*)",
+        "responses": 
+        [
+            "How long have you been %1?",
+            "What makes you think you are %1?",
+            "Does being %1 bother you?"
+        ]
+    },
+    {
+        "regex": "You are (.*)",
+        "responses": 
+        [
+            "Why do you think I am %1?",
+            "Does it matter if I am %1?",
+            "Would you prefer if I were not %1?"
+        ]
+    },
+    {
+        "regex": "Are you (.*)",
+        "responses": 
+        [
+            "Why are you interested if I am %1",
+            "Would you be happier if I were %1?",
+            "Perhaps you believe I am %1."
+        ]
+    },
+    {
+        "regex": "(I feel) (.*)",
+        "responses": 
+        [
+            "Do you often feel %2?",
+            "What do you think causes your feelings of %2?",
+            "Do you enjoy feeling %2?",
+            "Why do you feel %2?"
+        ]
+    },
+    {
+        "regex": "(I want) (.*)",
+        "responses": 
+        [
+            "What would it mean to you if you got %2?",
+            "Why do you want %2?",
+            "What would you do if you got %2?",
+            "If you got %2, then what would you do?"
+        ]
+    },
+    {
+        "regex": "(I think) (.*)",
+        "responses": 
+        [
+            "Do you doubt %2?",
+            "Why do you think %2?",
+            "Is it always %2?",
+            "Could there be another reason for %2?"
+        ]
+    },
+    {
+        "regex": "(.*)(\\?)$",
+        "responses": 
+        [
+            "Why do you ask?",
+            "How would an answer to that help you?",
+            "What do you think?",
+            "Are you asking me or yourself?"
+        ]
+    },
+    {
+        "regex": "I am feeling (.*)",
+        "responses": 
+        [
+            "Tell me more about these feelings.",
+            "Do you often feel %1?",
+            "What do you think makes you feel %1?",
+            "How long have you been feeling %1?"
+        ]
+    },
+    {
+        "regex": "I (love|like|dislike|hate) (.*)",
+        "responses": 
+        [
+            "Why do you %1 %2?",
+            "What about %2 makes you feel that way?",
+            "Do you often feel that you %1 %2?"
+        ]
+    },
+    {
+        "regex": "(good|glad|great|happy|excited|positive)",
+        "responses": 
+        [
+            "It's wonderful to hear you're feeling %1!",
+            "Being %1 can really lift your spirits. What's making you feel this way?",
+            "That's great to hear! What else is going well for you?"
+        ]
+    },
+    {
+        "regex": "(bad|sad|angry|depression|negative)",
+        "responses": 
+        [
+            "I'm sorry to hear that. Do you want to talk more about it?",
+            "Feeling %1 can be challenging. What do you think is contributing to these feelings?",
+            "It sounds like you're going through a tough time. How can I assist you further?"
+        ]
+    },
+    {
+        "regex": "she is (.*)",
+        "responses": 
+        [
+            "What leads you to believe she is %1?",
+            "What impact does her being %1 have on you?",
+            "How do you see her actions reflecting that she is %1?"
+        ]
+    },
+    {
+        "regex": "he is (.*)",
+        "responses": 
+        [
+            "What makes you say he is %1?",
+            "How does his being %1 affect you?",
+            "Can you see any actions of his that reflect being %1?"
+        ]
+    },
+    {
+        "regex": "it is (.*)",
+        "responses": 
+        [
+            "What reasons do you have to think it is %1?",
+            "How does it being %1 impact you or your perception?",
+            "In what ways do you see it acting because it is %1?"
+        ]
+    },
+    {
+        "regex": "we are (.*)",
+        "responses": 
+        [
+            "What makes us %1, in your opinion?",
+            "How does being %1 make us feel or act?",
+            "What does being %1 mean to us?"
+        ]
+    },
+    {
+        "regex": "they are (.*)",
+        "responses": 
+        [
+            "What leads you to believe they are %1?",
+            "How does them being %1 affect their actions or attitudes?",
+            "In what way does being %1 influence them?"
+        ]
+    },
+    {
+        "regex": "am I (.*)\\?",
+        "responses": 
+        [
+            "Why does it matter to you if you are %1?",
+            "Do you see yourself as %1?",
+            "What would being %1 mean for you?"
+        ]
+    },
+    {
+        "regex": "are you (.*)\\?",
+        "responses": 
+        [
+            "Why does my being %1 or not intrigue you?",
+            "Would my being %1 change anything for you?",
+            "Do you think I embody being %1?"
+        ]
+    },
+    {
+        "regex": "is he (.*)\\?",
+        "responses": 
+        [
+            "What's your interest in whether he is %1?",
+            "Would him being %1 affect your perspective?",
+            "Do you consider him as embodying %1?"
+        ]
+    },
+    {
+        "regex": "is she (.*)\\?",
+        "responses": 
+        [
+            "Why are you curious if she is %1?",
+            "How would her being %1 influence your view?",
+            "Do you see her as a %1 person?"
+        ]
+    },
+    {
+        "regex": "is it (.*)\\?",
+        "responses": 
+        [
+            "Why do you ponder if it is %1?",
+            "Would it being %1 make a difference to you?",
+            "What significance does it being %1 hold for you?"
+        ]
+    },
+    {
+        "regex": "are we (.*)\\?",
+        "responses": 
+        [
+            "Why do you wonder if we are %1?",
+            "Would our being %1 have an impact on you?",
+            "How does the idea of us being %1 resonate with you?"
+        ]
+    },
+    {
+        "regex": "are they (.*)\\?",
+        "responses": 
+        [
+            "What makes you question if they are %1?",
+            "Would their being %1 alter your perception?",
+            "Do you think their being %1 is significant?"
+        ]
+    },
+    {
+        "regex": "I do not (.*)",
+        "responses": 
+        [
+            "Why is it that you don't %1?",
+            "Could you share more about your reasons for not %1?"
+        ]
+    },
+    {
+        "regex": "I need (.*)",
+        "responses": 
+        [
+            "Why is %1 a necessity for you?",
+            "How would obtaining %1 affect your feelings or situation?",
+            "Has %1 been a long-standing need?"
+        ]
+    },
+    {
+        "regex": "you like (.*)",
+        "responses": 
+        [
+            "Indeed, I find %1 intriguing.",
+            "Yes, %1 has its appeal.",
+            "You're right, I do find %1 interesting."
+        ]
+    },
+    {
+        "regex": "they dislike (.*)",
+        "responses": 
+        [
+            "What reasons might they have for disliking %1?",
+            "How do you feel about their aversion to %1?",
+            "Can you think of how their disliking %1 influences them?"
+        ]
+    },
+    {
+        "regex": "she loves (.*)",
+        "responses": 
+        [
+            "What do you think drives her love for %1?",
+            "How does her love for %1 affect her actions or feelings?",
+            "Why is %1 so significant to her?"
+        ]
+    },
+    {
+        "regex": "(I|you|he|she|it|we|they) (.*)",
+        "responses": 
+        [
+            "I'd like more context about '%2'. Can you elaborate?",
+            "What exactly do you mean by '%2'?",
+            "The phrase isn't clear to me. Could you explain further?"
+        ]
+    },
+    {
+        "regex": ".*",
+        "responses": 
+        [
+            "I'm not sure I understand. Can you tell me more?",
+            "Let's move on. How do you feel about that?",
+            "Can you elaborate on that?",
+            "That's interesting. Please continue."
+        ]
+    }
+]
